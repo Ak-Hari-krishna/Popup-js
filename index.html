@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    <div class="container">
+        <button type="submit" class="btn" onclick="openPopup()">Click</button>
+        <div class="popup" id="popup">
+            <img src="check.png" alt="insert img">
+            <h2>Welcome</h2>
+            <p>To the Java Script Machine Coding</p>
+            <button type="button" onclick="closePopup()">Done</button>
+        </div>
+    </div>
+
+    <script>
+        let popup = document.getElementById('popup');
+
+        function openPopup(){
+            popup.classList.add('open-popup');
+        }
+
+        function closePopup(){
+            popup.classList.remove('open-popup');
+        }
+    </script>
+</body>
+</html>
